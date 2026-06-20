@@ -1,0 +1,151 @@
+campaign_id,campaign_name,campaign_type,city,start_date,end_date,attendees,beneficiaries_served,campaign_cost
+C001,Back to School Drive,Education Support,Ghaziabad,2024-10-08,2024-10-10,91,427,23434
+C002,Health Checkup Camp,Healthcare Awareness,Kanpur,2025-08-27,2025-08-31,35,97,38657
+C003,Meal Support Program,Food Distribution,Prayagraj,2025-09-08,2025-09-09,121,416,95181
+C004,Medical Outreach Program,Healthcare Awareness,Prayagraj,2024-08-13,2024-08-17,162,464,10851
+C005,Meal Support Program,Food Distribution,Lucknow,2025-03-08,2025-03-11,99,160,54118
+C006,Back to School Drive,Education Support,Lucknow,2025-01-24,2025-01-25,196,359,44671
+C007,Digital Learning Camp,Education Support,Kanpur,2025-04-15,2025-04-20,213,90,82357
+C008,Warmth for All,Clothing Distribution,Prayagraj,2025-09-25,2025-09-28,118,410,19116
+C009,Digital Learning Camp,Education Support,Kanpur,2024-08-21,2024-08-24,139,493,23238
+C010,Women's Health Workshop,Menstrual Hygiene,Ghaziabad,2025-04-09,2025-04-12,209,231,37460
+C011,Warmth for All,Clothing Distribution,Prayagraj,2025-11-30,2025-12-01,107,323,42087
+C012,Hunger Relief Campaign,Food Distribution,Prayagraj,2025-01-23,2025-01-26,132,400,52504
+C013,Back to School Drive,Education Support,Noida,2024-02-02,2024-02-05,157,83,37653
+C014,Healthy Living Campaign,Healthcare Awareness,Noida,2024-11-18,2024-11-20,222,379,70142
+C015,Hunger Relief Campaign,Food Distribution,Prayagraj,2024-05-22,2024-05-24,295,184,86622
+C016,Pink Health Campaign,Menstrual Hygiene,Ghaziabad,2025-02-12,2025-02-15,90,310,74686
+C017,Back to School Drive,Education Support,Ghaziabad,2024-04-22,2024-04-24,236,355,18326
+C018,Women's Health Workshop,Menstrual Hygiene,Prayagraj,2025-09-02,2025-09-06,148,333,11504
+C019,Digital Learning Camp,Education Support,Lucknow,2025-07-03,2025-07-06,77,200,66985
+C020,Hunger Relief Campaign,Food Distribution,Prayagraj,2024-01-04,2024-01-07,111,309,23947
+C021,Warmth for All,Clothing Distribution,Ghaziabad,2025-06-03,2025-06-08,98,241,31174
+C022,Healthy Living Campaign,Healthcare Awareness,Lucknow,2024-01-01,2024-01-06,270,59,24662
+C023,Blanket Donation Campaign,Clothing Distribution,Ghaziabad,2024-09-02,2024-09-03,60,93,73699
+C024,Digital Learning Camp,Education Support,Noida,2024-05-08,2024-05-10,104,185,79163
+C025,Medical Outreach Program,Healthcare Awareness,Ghaziabad,2024-08-04,2024-08-09,179,254,98039
+C026,Blanket Donation Campaign,Clothing Distribution,Kanpur,2025-06-13,2025-06-17,146,165,18392
+C027,Winter Clothing Drive,Clothing Distribution,Ghaziabad,2025-08-25,2025-08-30,132,53,19305
+C028,Back to School Drive,Education Support,Lucknow,2024-03-10,2024-03-11,56,313,41195
+C029,Warmth for All,Clothing Distribution,Prayagraj,2025-05-12,2025-05-14,87,420,84847
+C030,Medical Outreach Program,Healthcare Awareness,Noida,2024-09-05,2024-09-09,117,98,22704
+C031,Women's Health Workshop,Menstrual Hygiene,Noida,2025-03-09,2025-03-13,47,394,95649
+C032,Back to School Drive,Education Support,Kanpur,2025-02-16,2025-02-19,147,148,34931
+C033,Medical Outreach Program,Healthcare Awareness,Ghaziabad,2024-05-23,2024-05-27,162,286,42742
+C034,Books for Every Child,Education Support,Kanpur,2025-07-17,2025-07-18,296,478,11934
+C035,Back to School Drive,Education Support,Noida,2024-06-19,2024-06-23,266,159,62565
+C036,Back to School Drive,Education Support,Noida,2025-01-23,2025-01-24,155,451,69638
+C037,Blanket Donation Campaign,Clothing Distribution,Noida,2025-12-14,2025-12-19,99,147,48890
+C038,Community Food Drive,Food Distribution,Kanpur,2025-08-16,2025-08-21,180,79,16572
+C039,Medical Outreach Program,Healthcare Awareness,Ghaziabad,2025-05-29,2025-06-03,49,310,20500
+C040,Community Food Drive,Food Distribution,Ghaziabad,2025-09-01,2025-09-02,226,111,84668
+C041,Meal Support Program,Food Distribution,Prayagraj,2025-08-31,2025-09-01,61,264,96163
+C042,Healthy Living Campaign,Healthcare Awareness,Lucknow,2025-06-19,2025-06-22,124,392,51180
+C043,Hunger Relief Campaign,Food Distribution,Lucknow,2025-02-09,2025-02-11,254,211,19508
+C044,Books for Every Child,Education Support,Kanpur,2025-09-28,2025-10-03,57,325,37938
+C045,Medical Outreach Program,Healthcare Awareness,Kanpur,2024-05-15,2024-05-18,145,239,47353
+C046,Hunger Relief Campaign,Food Distribution,Prayagraj,2025-07-10,2025-07-13,290,54,97538
+C047,Medical Outreach Program,Healthcare Awareness,Ghaziabad,2025-11-10,2025-11-11,155,109,24029
+C048,Health Checkup Camp,Healthcare Awareness,Prayagraj,2024-10-05,2024-10-08,127,417,54942
+C049,Meal Support Program,Food Distribution,Prayagraj,2025-10-11,2025-10-14,270,178,16658
+C050,Digital Learning Camp,Education Support,Kanpur,2025-03-09,2025-03-12,21,220,27146
+C051,Winter Clothing Drive,Clothing Distribution,Noida,2025-03-28,2025-04-02,24,107,19862
+C052,Meal Support Program,Food Distribution,Prayagraj,2024-02-06,2024-02-09,95,270,26704
+C053,Books for Every Child,Education Support,Lucknow,2025-01-08,2025-01-09,127,399,42706
+C054,Books for Every Child,Education Support,Prayagraj,2025-07-27,2025-07-31,99,171,31299
+C055,Hunger Relief Campaign,Food Distribution,Lucknow,2024-01-26,2024-01-28,230,460,97806
+C056,Hunger Relief Campaign,Food Distribution,Noida,2024-06-12,2024-06-13,39,489,71694
+C057,Community Food Drive,Food Distribution,Lucknow,2025-04-16,2025-04-19,136,164,13101
+C058,Hunger Relief Campaign,Food Distribution,Kanpur,2024-12-02,2024-12-05,162,229,94080
+C059,Medical Outreach Program,Healthcare Awareness,Lucknow,2025-11-26,2025-12-01,34,109,44237
+C060,Meal Support Program,Food Distribution,Kanpur,2024-09-28,2024-09-29,242,226,51114
+C061,Pink Health Campaign,Menstrual Hygiene,Noida,2025-06-07,2025-06-08,117,180,15817
+C062,Pad Distribution Drive,Menstrual Hygiene,Ghaziabad,2025-06-16,2025-06-21,206,270,19171
+C063,Warmth for All,Clothing Distribution,Lucknow,2024-11-17,2024-11-18,279,208,97410
+C064,Women's Health Workshop,Menstrual Hygiene,Prayagraj,2025-02-16,2025-02-19,85,148,65108
+C065,Pink Health Campaign,Menstrual Hygiene,Prayagraj,2024-06-27,2024-07-02,174,257,81819
+C066,Books for Every Child,Education Support,Noida,2024-10-20,2024-10-22,184,288,67905
+C067,Pink Health Campaign,Menstrual Hygiene,Noida,2024-08-06,2024-08-11,106,387,21114
+C068,Warmth for All,Clothing Distribution,Lucknow,2025-11-10,2025-11-15,67,469,40784
+C069,Winter Clothing Drive,Clothing Distribution,Kanpur,2024-07-22,2024-07-24,43,175,72277
+C070,Health Checkup Camp,Healthcare Awareness,Prayagraj,2025-04-11,2025-04-15,119,417,60328
+C071,Women's Health Workshop,Menstrual Hygiene,Kanpur,2024-09-06,2024-09-08,74,448,65724
+C072,Community Food Drive,Food Distribution,Noida,2025-12-13,2025-12-18,45,335,42662
+C073,Books for Every Child,Education Support,Prayagraj,2024-05-16,2024-05-20,182,436,68008
+C074,Healthy Living Campaign,Healthcare Awareness,Prayagraj,2025-05-31,2025-06-04,248,131,72216
+C075,Women's Health Workshop,Menstrual Hygiene,Prayagraj,2024-09-10,2024-09-13,268,370,41358
+C076,Blanket Donation Campaign,Clothing Distribution,Ghaziabad,2024-03-20,2024-03-23,159,221,51904
+C077,Health Checkup Camp,Healthcare Awareness,Ghaziabad,2024-05-21,2024-05-23,216,405,30028
+C078,Community Food Drive,Food Distribution,Lucknow,2025-02-28,2025-03-04,297,288,64496
+C079,Back to School Drive,Education Support,Prayagraj,2025-03-06,2025-03-10,30,488,85456
+C080,Women's Health Workshop,Menstrual Hygiene,Lucknow,2024-01-07,2024-01-10,219,486,64921
+C081,Healthy Living Campaign,Healthcare Awareness,Ghaziabad,2025-07-13,2025-07-18,269,162,45774
+C082,Women's Health Workshop,Menstrual Hygiene,Lucknow,2024-01-30,2024-02-03,227,420,31632
+C083,Pad Distribution Drive,Menstrual Hygiene,Kanpur,2025-09-29,2025-10-04,221,353,83975
+C084,Back to School Drive,Education Support,Ghaziabad,2025-10-20,2025-10-24,256,143,16590
+C085,Blanket Donation Campaign,Clothing Distribution,Noida,2024-12-01,2024-12-03,187,222,59692
+C086,Blanket Donation Campaign,Clothing Distribution,Noida,2024-09-15,2024-09-16,29,433,80702
+C087,Books for Every Child,Education Support,Kanpur,2024-08-17,2024-08-18,35,176,36130
+C088,Digital Learning Camp,Education Support,Ghaziabad,2024-06-05,2024-06-07,262,392,24993
+C089,Health Checkup Camp,Healthcare Awareness,Lucknow,2025-04-21,2025-04-24,105,360,89593
+C090,Back to School Drive,Education Support,Prayagraj,2024-11-14,2024-11-15,33,209,85470
+C091,Women's Health Workshop,Menstrual Hygiene,Prayagraj,2024-07-22,2024-07-23,144,102,49529
+C092,Health Checkup Camp,Healthcare Awareness,Lucknow,2025-08-02,2025-08-03,292,269,96706
+C093,Winter Clothing Drive,Clothing Distribution,Kanpur,2025-06-02,2025-06-05,235,471,74251
+C094,Books for Every Child,Education Support,Ghaziabad,2025-01-05,2025-01-09,242,140,78386
+C095,Warmth for All,Clothing Distribution,Noida,2025-07-05,2025-07-09,243,472,87656
+C096,Blanket Donation Campaign,Clothing Distribution,Lucknow,2024-09-08,2024-09-09,250,174,70910
+C097,Healthy Living Campaign,Healthcare Awareness,Lucknow,2025-11-15,2025-11-19,34,303,52600
+C098,Hunger Relief Campaign,Food Distribution,Lucknow,2024-08-05,2024-08-08,194,193,88139
+C099,Warmth for All,Clothing Distribution,Ghaziabad,2024-01-11,2024-01-16,63,173,63271
+C100,Pink Health Campaign,Menstrual Hygiene,Noida,2024-09-03,2024-09-07,249,455,12260
+C101,Books for Every Child,Education Support,Ghaziabad,2024-08-14,2024-08-18,176,389,86225
+C102,Blanket Donation Campaign,Clothing Distribution,Lucknow,2025-07-20,2025-07-25,237,431,82140
+C103,Blanket Donation Campaign,Clothing Distribution,Lucknow,2025-12-20,2025-12-24,176,178,40217
+C104,Digital Learning Camp,Education Support,Kanpur,2024-07-16,2024-07-19,294,440,34267
+C105,Community Food Drive,Food Distribution,Prayagraj,2025-05-10,2025-05-13,288,355,47093
+C106,Back to School Drive,Education Support,Lucknow,2024-10-30,2024-11-01,111,204,11854
+C107,Health Checkup Camp,Healthcare Awareness,Kanpur,2024-10-07,2024-10-08,169,407,26551
+C108,Pad Distribution Drive,Menstrual Hygiene,Lucknow,2024-01-13,2024-01-18,260,295,67733
+C109,Winter Clothing Drive,Clothing Distribution,Noida,2024-02-22,2024-02-25,78,470,18564
+C110,Women's Health Workshop,Menstrual Hygiene,Kanpur,2024-03-16,2024-03-21,97,126,83772
+C111,Winter Clothing Drive,Clothing Distribution,Prayagraj,2024-09-11,2024-09-12,233,360,88135
+C112,Health Checkup Camp,Healthcare Awareness,Noida,2025-06-19,2025-06-23,246,202,87139
+C113,Women's Health Workshop,Menstrual Hygiene,Kanpur,2025-08-05,2025-08-10,70,440,37235
+C114,Hunger Relief Campaign,Food Distribution,Ghaziabad,2025-11-07,2025-11-08,142,138,82350
+C115,Back to School Drive,Education Support,Noida,2024-01-03,2024-01-07,260,199,14278
+C116,Hunger Relief Campaign,Food Distribution,Noida,2025-12-24,2025-12-27,56,401,40595
+C117,Warmth for All,Clothing Distribution,Noida,2025-08-26,2025-08-28,78,328,39466
+C118,Hunger Relief Campaign,Food Distribution,Kanpur,2024-05-25,2024-05-26,104,455,50319
+C119,Healthy Living Campaign,Healthcare Awareness,Noida,2025-08-05,2025-08-08,83,289,49857
+C120,Women's Health Workshop,Menstrual Hygiene,Noida,2025-05-27,2025-06-01,244,91,88385
+C121,Books for Every Child,Education Support,Lucknow,2024-11-26,2024-12-01,33,96,40005
+C122,Healthy Living Campaign,Healthcare Awareness,Prayagraj,2024-01-22,2024-01-25,40,440,32962
+C123,Pink Health Campaign,Menstrual Hygiene,Lucknow,2025-10-29,2025-11-02,112,349,67132
+C124,Pad Distribution Drive,Menstrual Hygiene,Noida,2025-04-26,2025-04-29,190,214,97835
+C125,Back to School Drive,Education Support,Noida,2024-12-03,2024-12-07,167,389,62488
+C126,Health Checkup Camp,Healthcare Awareness,Lucknow,2025-04-10,2025-04-11,149,215,25194
+C127,Pink Health Campaign,Menstrual Hygiene,Noida,2024-01-02,2024-01-07,231,77,34586
+C128,Medical Outreach Program,Healthcare Awareness,Noida,2025-09-29,2025-10-03,46,154,45003
+C129,Health Checkup Camp,Healthcare Awareness,Noida,2024-10-21,2024-10-25,82,64,92578
+C130,Health Checkup Camp,Healthcare Awareness,Lucknow,2025-12-27,2025-12-29,27,332,63476
+C131,Back to School Drive,Education Support,Kanpur,2024-04-26,2024-04-30,98,305,48254
+C132,Healthy Living Campaign,Healthcare Awareness,Noida,2024-10-06,2024-10-10,261,174,69871
+C133,Health Checkup Camp,Healthcare Awareness,Prayagraj,2025-01-27,2025-01-29,280,432,27892
+C134,Books for Every Child,Education Support,Prayagraj,2025-02-28,2025-03-03,156,470,10336
+C135,Warmth for All,Clothing Distribution,Prayagraj,2024-11-01,2024-11-06,270,493,29476
+C136,Pink Health Campaign,Menstrual Hygiene,Lucknow,2025-05-10,2025-05-13,298,243,69682
+C137,Winter Clothing Drive,Clothing Distribution,Prayagraj,2025-12-15,2025-12-17,216,169,63841
+C138,Books for Every Child,Education Support,Noida,2025-04-29,2025-05-03,97,303,14852
+C139,Meal Support Program,Food Distribution,Kanpur,2025-08-27,2025-08-30,245,101,78937
+C140,Pad Distribution Drive,Menstrual Hygiene,Ghaziabad,2024-05-27,2024-05-31,58,290,44737
+C141,Warmth for All,Clothing Distribution,Kanpur,2025-12-10,2025-12-14,188,486,98389
+C142,Medical Outreach Program,Healthcare Awareness,Prayagraj,2024-11-20,2024-11-24,38,366,18968
+C143,Meal Support Program,Food Distribution,Ghaziabad,2025-12-01,2025-12-04,66,272,22903
+C144,Books for Every Child,Education Support,Kanpur,2024-06-19,2024-06-22,43,216,17355
+C145,Blanket Donation Campaign,Clothing Distribution,Ghaziabad,2025-01-18,2025-01-22,145,321,64008
+C146,Healthy Living Campaign,Healthcare Awareness,Ghaziabad,2024-07-03,2024-07-05,60,362,60140
+C147,Healthy Living Campaign,Healthcare Awareness,Prayagraj,2024-09-03,2024-09-07,93,168,70443
+C148,Blanket Donation Campaign,Clothing Distribution,Noida,2024-09-18,2024-09-19,167,396,81643
+C149,Community Food Drive,Food Distribution,Prayagraj,2025-03-28,2025-03-31,173,377,65615
+C150,Blanket Donation Campaign,Clothing Distribution,Noida,2024-11-05,2024-11-07,267,104,41091
